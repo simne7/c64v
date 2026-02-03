@@ -28,7 +28,7 @@ export function DimensionCard({
   const defaultUserPrompt = experiment[`${dimension}_user_prompt`];
   const defaultCvData = experiment[`${dimension}_cv_input`];
   const defaultJobData = experiment[`${dimension}_jd_input`];
-  const defaultResult = experiment[`${dimension}_result`].result;
+  const defaultResult = experiment[`${dimension}_result`]?.result;
   const title = dimension;
 
   const [systemPrompt, setSystemPrompt] = useState(defaultSystemPrompt);

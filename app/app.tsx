@@ -193,14 +193,14 @@ export default function App() {
                 )}
               </button>
             </div>
-            {experiment && experiment.cv && (
+            {experiment && (
               <EditableInput
                 label="CV Input"
                 icon={<FileText className="w-4 h-4 text-gray-600" />}
                 placeholder="Paste your CV text here..."
                 rows={10}
                 colorScheme="blue"
-                defaultValue={experiment.cv}
+                defaultValue={experiment.cv || ""}
                 onSave={async (cv) => {
                   await supabase
                     .from(experimentsTable)
