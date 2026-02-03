@@ -1,0 +1,39 @@
+{
+  "name": "c64",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "lint:full": "eslint && tsc --noEmit",
+    "depcheck": "depcheck",
+    "knip": "knip"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.16",
+    "@langchain/openai": "^1.2.3",
+    "@supabase/ssr": "^0.8.0",
+    "lucide-react": "0.487.0",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tw-animate-css": "1.3.8",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "depcheck": "^1.4.7",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "knip": "^5.83.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4",
+    "type-fest": "^5.4.3",
+    "typescript": "^5"
+  }
+}
